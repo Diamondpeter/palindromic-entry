@@ -14,8 +14,8 @@
 import { readdirSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 
-const inputDir = process.env.INPUT_DIR ?? "/input";
-const outputDir = process.env.OUTPUT_DIR ?? "/output";
+const inputDir = process.env.MAKEFUN_INPUT_DIR ?? "/input";
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
 // Radii scratch space, reused for every line. Lines run to 5,000 bytes,
 // but size it from the longest line actually seen, just in case.
